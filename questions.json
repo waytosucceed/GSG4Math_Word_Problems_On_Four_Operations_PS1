@@ -1,0 +1,260 @@
+{
+  "heading": "GSG4Math_Single-Step Word Problems",
+  "topics": [
+    {
+      "heading": "Single-Step Word Problems",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Lucas had some tokens. He lost 23 tokens. After that, he had 58 tokens left.<br>How many tokens did Lucas have at the start?"
+    ],
+    "options": [
+      { "text": "35" },
+      { "text": "58" },
+      { "text": "81" },
+      { "text": "91" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A jar contained some beads. Then 36 beads were added. After that, there were 94 beads in the jar.<br>How many beads were in the jar at first?"
+    ],
+    "options": [
+      { "text": "48" },
+      { "text": "58" },
+      { "text": "94" },
+      { "text": "130" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "There are 74 students going on a camp. Each minibus can carry 12 students. Every student must have a seat.<br>What is the minimum number of minibuses needed?"
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A bakery packs cupcakes into boxes. Each box holds 8 cupcakes. There are 65 cupcakes in total.<br>What is the fewest number of boxes needed to pack 65 cupcakes?"
+    ],
+    "options": [
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "There are 9 bags with the same number of lollies in each bag. Altogether, there are 63 lollies.<br>How many lollies are in each bag?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "9" },
+      { "text": "18" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Each table has 8 chairs. There are 7 tables.<br>How many chairs are there altogether?"
+    ],
+    "options": [
+      { "text": "48" },
+      { "text": "54" },
+      { "text": "56" },
+      { "text": "64" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Each of the following numbers is divided by the same number.<br>Which number will give the smallest quotient?"
+    ],
+    "options": [
+      { "text": "28" },
+      { "text": "35" },
+      { "text": "42" },
+      { "text": "56" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Two ribbons are cut into the same number of equal pieces.<br>Which ribbon will have shorter pieces?"
+    ],
+    "options": [
+      { "text": "A 40 cm ribbon" },
+      { "text": "A 60 cm ribbon" },
+      { "text": "Both will be the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "30 biscuits are shared equally.<br> Ava shares them among 5 children.<br> Noah shares them among 6 children.<br>Who gives fewer biscuits to each child?"
+    ],
+    "options": [
+      { "text": "Ava" },
+      { "text": "Noah" },
+      { "text": "Both give the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A bottle contains 24 litres of juice.<br> Liam pours the juice equally into 4 bottles.<br> Ella pours the juice equally into 6 bottles.<br>Whose bottles contain less juice each?"
+    ],
+    "options": [
+      { "text": "Liam’s" },
+      { "text": "Ella’s" },
+      { "text": "Both contain the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Mia and Jack both start with 35 stickers.<br> Mia is given 14 more stickers.<br> Jack is given 9 more stickers.<br>Who has more stickers at the end?"
+    ],
+    "options": [
+      { "text": "Mia" },
+      { "text": "Jack" },
+      { "text": "Both have the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Noah and Oliver both start with 60 marbles.<br> Noah gives away 22 marbles. <br>Oliver gives away 17 marbles.<br>Who has more marbles left?"
+    ],
+    "options": [
+      { "text": "Noah" },
+      { "text": "Oliver" },
+      { "text": "Both have the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Ella buys 4 identical notebooks for $28. The shop then offers one more identical notebook for $5.<br>How much does Ella pay altogether?"
+    ],
+    "options": [
+      { "text": "$32" },
+      { "text": "$33" },
+      { "text": "$34" },
+      { "text": "$35" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Liam buys 8 identical markers for $24. Ava buys 6 identical markers for $18.<br>Who pays more for each marker?"
+    ],
+    "options": [
+      { "text": "Liam" },
+      { "text": "Ava" },
+      { "text": "Both pay the same" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A library is packing 117 books into cartons. Each carton can hold 10 books.<br>What is the minimum number of cartons needed?"
+    ],
+    "options": [
+      { "text": "9" },
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A stick is 72 cm long and is cut into 9 equal pieces.<br>Which method cannot be used to find the length of each piece?"
+    ],
+    "options": [
+      { "text": "Dividing 72 by 9" },
+      { "text": "Sharing 72 cm equally into 9 parts" },
+      { "text": "Splitting the stick into equal lengths" },
+      { "text": "Subtracting 9 cm from 72 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A number is divided by 8. The quotient is less than 10.<br>Which number cannot be the dividend?"
+    ],
+    "options": [
+      { "text": "72" },
+      { "text": "79" },
+      { "text": "82" },
+      { "text": "64" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A number is divided by 8.<br>The quotient is greater than 4 but less than 7.<br>Which number could be the dividend?"
+    ],
+    "options": [
+      { "text": "31" },
+      { "text": "46" },
+      { "text": "56" },
+      { "text": "64" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Two numbers are divided by 7. Both divisions give a quotient of 6.<br>Which statement is true?"
+    ],
+    "options": [
+      { "text": "The number with remainder 1 is larger" },
+      { "text": "The number with remainder 4 is larger" },
+      { "text": "Both numbers are equal" },
+      { "text": "Not enough information" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}

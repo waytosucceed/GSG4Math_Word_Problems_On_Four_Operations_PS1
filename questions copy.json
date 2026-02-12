@@ -1,0 +1,295 @@
+{
+  "heading": "G6_Multiplication",
+  "topics": [
+    {
+      "heading": "Multiplication",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find 42 × 27"],
+    "options": [
+      { "text": "1034" },
+      { "text": "1245" },
+      { "text": "1372" },
+      { "text": "1134" }
+    ],
+    "answer": 3
+  },
+  {
+  "questionNo": 2,
+  "question": ["Multiply 43 by 7"],
+  "type": "multiply",
+  "layout": {
+    "top":    ["4", "3"],
+    "bottom": [ "7"],
+    "result": ["_", "_", "_"]
+  },
+  "answer": ["3","0","1"]
+},
+  {
+  "questionNo": 3,
+  "question": ["Multiply: 24 × 20"],
+  "type": "multiply",
+  "layout": {
+    "top":    ["2", "4"],
+    "bottom": ["2", "0"],
+    "partials": [
+      [ "_", "_"],   
+      ["4", "8", "0"]  
+    ],
+    "result": ["4", "8","0"]
+  },
+  "answer": ["8","0"]
+},
+  {
+    "questionNo": 4,
+    "question": ["Find the missing digit."],
+    "options": [
+      { "text": "6" },
+      { "text": "5" },
+      { "text": "4" },
+      { "text": "3" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Find the missing digits."],
+    "options": [
+      { "text": "a=4, b=6" },
+      { "text": "a=7, b=4" },
+      { "text": "a=5, b=4" },
+      { "text": "a=5, b=6" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["Find the product 123 × 45"],
+    "options": [
+      { "text": "5535" },
+      { "text": "5445" },
+      { "text": "5515" },
+      { "text": "5635" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Multiply 234 and 62"],
+    "options": [
+      { "text": "14708" },
+      { "text": "13408" },
+      { "text": "12408" },
+      { "text": "14508" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Find the missing digits."],
+    "options": [
+      { "text": "a=4, b=6" },
+      { "text": "a=4, b=2" },
+      { "text": "a=6, b=5" },
+      { "text": "a=5, b=2" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["What is the value of 248 × 17?"],
+    "options": [
+      { "text": "3216" },
+      { "text": "4216" },
+      { "text": "3652" },
+      { "text": "4218" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Multiply 163 by 24."],
+    "options": [
+      { "text": "3872" },
+      { "text": "3642" },
+      { "text": "3912" },
+      { "text": "4128" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Find the product of 324 and 18."],
+    "options": [
+      { "text": "5732" },
+      { "text": "5832" },
+      { "text": "5821" },
+      { "text": "5688" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Compute 207 × 36"],
+    "options": [
+      { "text": "7452" },
+      { "text": "7453" },
+      { "text": "7032" },
+      { "text": "7592" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["451 multiplied by 14 gives:"],
+    "options": [
+      { "text": "6314" },
+      { "text": "5214" },
+      { "text": "6414" },
+      { "text": "4714" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["189 times 27 is:"],
+    "options": [
+      { "text": "5093" },
+      { "text": "4803" },
+      { "text": "5103" },
+      { "text": "5003" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Multiply 316 by 25:"],
+    "options": [
+      { "text": "7850" },
+      { "text": "7900" },
+      { "text": "8040" },
+      { "text": "8200" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which of the following calculations is incorrect?"],
+    "options": [
+      { "text": "34 × 21 = 714" },
+      { "text": "46 × 32 = 1472" },
+      { "text": "59 × 23 = 1356" },
+      { "text": "27 × 41 = 1107" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["Which of the following calculations is incorrect?"],
+    "options": [
+      { "text": "48 × 19 = 910" },
+      { "text": "72 × 14 = 1008" },
+      { "text": "63 × 25 = 1575" },
+      { "text": "56 × 22 = 1232" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which of the following calculations is correct?"],
+    "options": [
+      { "text": "37 × 28 = 918" },
+      { "text": "52 × 34 = 1708" },
+      { "text": "29 × 16 = 464" },
+      { "text": "41 × 23 = 963" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which of the following calculations is correct?"],
+    "options": [
+      { "text": "43 × 27 = 1221" },
+      { "text": "64 × 15 = 920" },
+      { "text": "58 × 14 = 810" },
+      { "text": "36 × 19 = 684" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["Which of the following calculations is incorrect?"],
+    "options": [
+      { "text": "45 × 26 = 1179" },
+      { "text": "51 × 18 = 918" },
+      { "text": "38 × 27 = 1026" },
+      { "text": "67 × 24 = 1608" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Find the Rule and Complete the Table"
+    ],
+    "type": "table",
+    "input": ["Multiply","Input","Output","4", "80", "_____", "180","7","_____","15","_____"],
+    "answer": ["9","140","300"]
+  },
+  {
+    "questionNo": 22,
+    "question": ["Four numbers are given below:<br>6, 7, 8, 9<br>Select two numbers that have a product of 54.<br>______ and ______"],
+    "input": ["",""],
+    "answer": ["6","9"],
+    "orderNotImportant": true
+  },
+  {
+    "questionNo": 23,
+    "question": ["Fill in the blank to make the statement true:<br>100 <  ___ × 4<br>Which of the following numbers can go in the box?"],
+    "options": [
+      { "text": "20" },
+      { "text": "24" },
+      { "text": "25" },
+      { "text": "26" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 24,
+    "question": ["450 → 900<br>To change the calculator screen to show the second number, I would press:<br><drop>_____</drop> ______"],
+    "type": "drop-down",
+    "operators": ["+","-","×","÷"],
+    "input": ["",""],
+    "answer": ["×","2"]
+  },
+  {
+    "questionNo": 25,
+    "question": ["If we multiply 35 by 4, the result is 140.<br>State whether the statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 26,
+    "question": ["Fill in the blank to complete this multiplication sentence:<br>______ × 7 = 63"],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 26,
+    "question": ["Fill in the blank to complete this multiplication sentence:<br>______ × 6 = 48"],
+    "input": [""],
+    "answer": ["8"]
+  }
+]
+
+
+    }
+  ]
+}
